@@ -1,3 +1,4 @@
+import "dotenv/config";
 import { MongoClient } from 'mongodb';
 
 const uri = process.env.DATABASE_URL || "mongodb+srv://eslamabdullatif21_db_user:whqHL67PTr4ikyja@cluster0.jpwsjwm.mongodb.net/water_database?retryWrites=true&w=majority&appName=Cluster0";
