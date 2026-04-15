@@ -15,7 +15,7 @@ import {
   DialogTrigger,
 } from "@/components/ui/dialog";
 import { ConfirmationDialog } from "@/components/ui/confirmation-dialog";
-import { Toast, useToast } from "@/components/ui/toast";
+import { Toast, useToast } from "@/components/ui/custom-toast";
 import {
   Plus,
   Edit,
