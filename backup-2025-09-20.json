@@ -1,0 +1,98 @@
+{
+  "timestamp": "2025-09-20T17:33:59.949Z",
+  "database": "water_database",
+  "collection": "products",
+  "totalProducts": 9,
+  "products": [
+    {
+      "id": "68cee0adb262e0099eab963e",
+      "name": "قاروره مياه أحد ٥ جالون ( 18.9لتر ) مملوءة",
+      "price": 25,
+      "category": "قوارير مياه",
+      "inStock": true,
+      "featured": true,
+      "createdAt": "2025-09-20T17:13:17.771Z",
+      "updatedAt": "2025-09-20T17:13:17.771Z"
+    },
+    {
+      "id": "68cee0adb262e0099eab963f",
+      "name": "قارورة مياه أحد 4 جالون (16 لتر )",
+      "price": 6,
+      "category": "قوارير مياه",
+      "inStock": true,
+      "featured": true,
+      "createdAt": "2025-09-20T17:13:17.771Z",
+      "updatedAt": "2025-09-20T17:13:17.771Z"
+    },
+    {
+      "id": "68cee0adb262e0099eab9640",
+      "name": "قارورة مياه أحد 4 جالون (16 لتر )",
+      "price": 5,
+      "category": "قوارير مياه",
+      "inStock": true,
+      "featured": true,
+      "createdAt": "2025-09-20T17:13:17.771Z",
+      "updatedAt": "2025-09-20T17:13:17.771Z"
+    },
+    {
+      "id": "68cee0adb262e0099eab9641",
+      "name": "مضخة مياه أحد",
+      "price": 85,
+      "category": "اضافات مميزه",
+      "inStock": true,
+      "featured": true,
+      "createdAt": "2025-09-20T17:13:17.771Z",
+      "updatedAt": "2025-09-20T17:13:17.771Z"
+    },
+    {
+      "id": "68cee0adb262e0099eab9642",
+      "name": "براد مياه أحد",
+      "price": 450,
+      "category": "اضافات مميزه",
+      "inStock": true,
+      "featured": true,
+      "createdAt": "2025-09-20T17:13:17.771Z",
+      "updatedAt": "2025-09-20T17:13:17.771Z"
+    },
+    {
+      "id": "68cee0adb262e0099eab9643",
+      "name": "دفتر كوبونات فئة ٢٥ ورقة مياه أحد",
+      "price": 160,
+      "category": "كوبونات",
+      "inStock": true,
+      "featured": false,
+      "createdAt": "2025-09-20T17:13:17.771Z",
+      "updatedAt": "2025-09-20T17:13:17.771Z"
+    },
+    {
+      "id": "68cee0adb262e0099eab9644",
+      "name": "دفتر كوبونات فئة ٥٠ ورقة مياه أحد",
+      "price": 305,
+      "category": "كوبونات",
+      "inStock": true,
+      "featured": false,
+      "createdAt": "2025-09-20T17:13:17.771Z",
+      "updatedAt": "2025-09-20T17:13:17.771Z"
+    },
+    {
+      "id": "68cee0adb262e0099eab9645",
+      "name": "دفتر كوبونات ١٠٠ ورقة مياه أحد",
+      "price": 575,
+      "category": "كوبونات",
+      "inStock": true,
+      "featured": false,
+      "createdAt": "2025-09-20T17:13:17.771Z",
+      "updatedAt": "2025-09-20T17:13:17.771Z"
+    },
+    {
+      "id": "68cee5417321da8ab3af89ff",
+      "name": "test",
+      "price": 22,
+      "category": "قوارير مياه",
+      "inStock": true,
+      "featured": false,
+      "createdAt": "2025-09-20T17:32:49.654Z",
+      "updatedAt": "2025-09-20T17:32:49.654Z"
+    }
+  ]
+}
